@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DamianDianaRoxanaLab7.MainPage"
+             Title="Home">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <!-- Imagine personalizată -->
+            <Image Source="kitty.jpg"
+                   HeightRequest="180"
+                   Aspect="AspectFit"
+                   SemanticProperties.Description="Kitty" />
+
+            <!-- Titlu personalizat -->
+            <Label Text="Bună! Eu sunt Diana "
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Subtitlu -->
+            <Label Text="Aceasta este aplicația mea creată în laboratorul de MAUI."
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="DarkGray" />
+
+            <!-- Text suplimentar -->
+            <Label Text="Pagina principală a fost personalizată conform cerințelor laboratorului."
+                   FontSize="16"
+                   HorizontalOptions="Center" />
+
+            <!-- Buton opțional -->
+            <Button 
+                Text="Apasă-mă!"
+                BackgroundColor="#512BD4"
+                TextColor="White"
+                CornerRadius="8"
+                HeightRequest="45"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
